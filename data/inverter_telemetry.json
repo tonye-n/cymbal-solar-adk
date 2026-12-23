@@ -1,0 +1,18 @@
+{
+  "INV-HG-101": {
+    "device_id": "INV-HG-101",
+    "model": "HelioGrid Pro-5000",
+    "telemetry": {
+      "temperature_c": 42,
+      "alarm": "POWER_MODULE_WARNING"
+    }
+  },
+  "INV-HG-102": {
+    "device_id": "INV-HG-102",
+    "model": "HelioGrid Pro-5000",
+    "telemetry": {
+      "temperature_c": 38,
+      "alarm": null
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "manual_id": "M-001",
+    "title": "Power module diagnostics",
+    "content": "Synthetic practice reference: HelioGrid inverter power module HG-PM-480; investigate telemetry alarms before replacement."
+  },
+  {
+    "manual_id": "M-002",
+    "title": "Cooling fan diagnostics",
+    "content": "Synthetic practice reference: HG-FAN-ASSY cooling fan; inspect reported fan status and thermal telemetry."
+  },
+  {
+    "manual_id": "M-003",
+    "title": "Fuse service overview",
+    "content": "Synthetic practice reference: PV-FUSE-100A fuse; qualified technicians must follow approved isolation procedures."
+  },
+  {
+    "manual_id": "M-004",
+    "title": "PV cell fault overview",
+    "content": "Synthetic practice reference: PV-CELL-900 cell; correlate device alarms and approved diagnostic records."
+  },
+  {
+    "manual_id": "M-005",
+    "title": "Telemetry interpretation",
+    "content": "Synthetic practice reference: temperature, device identifier, inverter model and alarm history provide diagnostic context."
+  },
+  {
+    "manual_id": "M-006",
+    "title": "Electrical safety",
+    "content": "Synthetic practice reference: high-voltage work requires qualified personnel and approved site safety procedures."
+  }
+]

@@ -1,0 +1,3 @@
+#!/bin/sh
+set -eu
+printf '%s\n' 'Local practice scaffold: no pre-provisioned lab assets to initialise.'

@@ -1,0 +1,22 @@
+{
+  "HG-PM-480": {
+    "in_stock": true,
+    "depot": "Central-Denver",
+    "qty": 14
+  },
+  "PV-FUSE-100A": {
+    "in_stock": false,
+    "depot": null,
+    "qty": 0
+  },
+  "HG-FAN-ASSY": {
+    "in_stock": true,
+    "depot": "Central-Denver",
+    "qty": 3
+  },
+  "PV-CELL-900": {
+    "in_stock": false,
+    "depot": null,
+    "qty": 0
+  }
+}
